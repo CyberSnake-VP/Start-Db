@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "./static/css/main.cfffeaa4.css",
+    "main.js": "./static/js/main.16d4a7e3.js",
+    "static/media/person6.jpeg": "./static/media/person6.de5b9f99f0f46e49e49a.jpeg",
+    "static/media/person2.jpeg": "./static/media/person2.b626cd990cd6afc69f85.jpeg",
+    "static/media/person9.jpeg": "./static/media/person9.7f61d7146b62f0f57f0a.jpeg",
+    "static/media/person15.jpeg": "./static/media/person15.becf2225abb0d0fe3b1f.jpeg",
+    "static/media/person10.jpeg": "./static/media/person10.478d7697187ab65d55f0.jpeg",
+    "static/media/person7.jpeg": "./static/media/person7.c35a19fdaf3af885bbaa.jpeg",
+    "static/media/person1.jpeg": "./static/media/person1.d68110cb68b3d2591d8d.jpeg",
+    "static/media/person17.jpeg": "./static/media/person17.607ead6f74e1bf3ffbe8.jpeg",
+    "static/media/person3.jpeg": "./static/media/person3.791d05499e639661d82e.jpeg",
+    "static/media/person11.jpeg": "./static/media/person11.cfc027ca492aff396b9c.jpeg",
+    "static/media/person4.jpeg": "./static/media/person4.d97573b0440e02d014c0.jpeg",
+    "static/media/person12.jpeg": "./static/media/person12.60adc6382ac7f2e52201.jpeg",
+    "static/media/person5.jpeg": "./static/media/person5.5af4a931ebb56d90e72e.jpeg",
+    "static/media/person8.jpeg": "./static/media/person8.efcfea42aafe082a1bb1.jpeg",
+    "static/media/person13.jpeg": "./static/media/person13.71bb534f46a8bbec3509.jpeg",
+    "index.html": "./index.html",
+    "main.cfffeaa4.css.map": "./static/css/main.cfffeaa4.css.map",
+    "main.16d4a7e3.js.map": "./static/js/main.16d4a7e3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cfffeaa4.css",
+    "static/js/main.16d4a7e3.js"
+  ]
+}
